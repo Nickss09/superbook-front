@@ -102,7 +102,7 @@ export default function GenrePage() {
         <h1>{title}</h1>
 
         <button className="menu-button" type="button" aria-label="Abrir menu">
-          <span className='quizz' type='button' />
+          {/* <span className='quizz' type='button' /> */}
           <span />
           <span />
         </button>
